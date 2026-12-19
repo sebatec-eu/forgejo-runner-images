@@ -30,7 +30,7 @@ jobs:
       cancel-in-progress: true
     runs-on: ubuntu-latest
     container:
-      image: "docker.io/debian:testing@sha256:c240b815979ec685c62bcab142767b8b4fef7599f333e648b5373aebff20e781"
+      image: "docker.io/debian:testing@sha256:5577ffd0387024c3b3a6491d2c33d9895caccfd545ceb113adb6ec9cda03c785"
       options: --privileged
     permissions:
       packages: write
