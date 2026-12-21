@@ -13,7 +13,7 @@ jobs:
           - release: testing
     runs-on: ubuntu-latest
     container:
-      image: "docker.io/debian:testing@sha256:5577ffd0387024c3b3a6491d2c33d9895caccfd545ceb113adb6ec9cda03c785"
+      image: "docker.io/debian:testing@sha256:c1ebfea5b7ecaedc38644a60fbd64dea967dd829933a869ca200d1368c81fa74"
       options: --privileged
     steps:
       - name: Install relevant tools
